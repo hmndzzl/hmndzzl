@@ -65,8 +65,6 @@ Fourth-year Computer Science student at Universidad del Valle de Guatemala. Full
 
 ### Administrative Platform for San Pedro Nolasco Parish
 
-I worked with a team to build a web app that helps the parish manage volunteer shifts, room reservations, and events. The app lets users check room availability, prevent scheduling conflicts, and request shift swaps.
-
 [![San Pedro Nolasco Parish platform repository](https://github-stats-extended.vercel.app/api/pin?username=hmndzzl&repo=Software_Proyecto&show_owner=true&theme=dark_github_repocard)](https://github.com/hmndzzl/Software_Proyecto)
 
 
