@@ -12,7 +12,6 @@ I worked with a team to build a web app that helps the parish manage volunteer s
 
 [![San Pedro Nolasco Parish platform repository](https://github-stats-extended.vercel.app/api/pin?username=hmndzzl&repo=Software_Proyecto&show_owner=true&theme=dark_github_repocard)](https://github.com/hmndzzl/Software_Proyecto)
 
-[View source code and documentation](https://github.com/hmndzzl/Software_Proyecto)
 
 ## Tech Stack
 
@@ -48,8 +47,24 @@ I worked with a team to build a web app that helps the parish manage volunteer s
 
 ## GitHub Activity
 
-[![GitHub Contribution Streak](https://streak-stats.demolab.com/?user=hmndzzl&theme=shadow-orange&hide_border=true&fire=EB8900&ring=EB5454&currStreakNum=EB8900&sideNums=EB8900&currStreakLabel=EB5454&stroke=EB5454&sideLabels=EB5454&dates=BEBEBE&background=000000)](https://github.com/hmndzzl#contribution-activity)
-
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=hmndzzl&rank_icon=github&show_icons=true&include_all_commits=true&theme=dark_github)](https://github.com/hmndzzl)
-
-[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=hmndzzl&layout=donut&langs_count=5&hide_values=true&theme=dark_github)](https://github.com/hmndzzl?tab=repositories)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/hmndzzl">
+        <img src="https://github-stats-extended.vercel.app/api?username=hmndzzl&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github" alt="GitHub Stats" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/hmndzzl?tab=repositories">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=hmndzzl&amp;layout=donut&amp;langs_count=5&amp;hide_values=true&amp;theme=dark_github" alt="Top Languages" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/hmndzzl#contribution-activity">
+        <img src="https://streak-stats.demolab.com/?user=hmndzzl&amp;theme=shadow-orange&amp;hide_border=true&amp;fire=EB8900&amp;ring=EB5454&amp;currStreakNum=EB8900&amp;sideNums=EB8900&amp;currStreakLabel=EB5454&amp;stroke=EB5454&amp;sideLabels=EB5454&amp;dates=BEBEBE&amp;background=000000" alt="GitHub Contribution Streak" />
+      </a>
+    </td>
+  </tr>
+</table>
