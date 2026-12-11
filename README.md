@@ -1,8 +1,10 @@
 # Hugo Méndez
 
-![Profile Views](https://komarev.com/ghpvc/?username=hmndzzl&color=2AA889&style=flat-square&label=Profile+Views)
+Fourth-year Computer Science student at Universidad del Valle de Guatemala. Full Stack Developer.
 
-Fourth-year Computer Science student at Universidad del Valle de Guatemala. Full Stack Developer. 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hmndzzl&amp;color=2AA889&amp;style=flat-square&amp;label=Profile+Views" alt="Profile Views" />
+</p>
 
 ## Tech Stack
 
