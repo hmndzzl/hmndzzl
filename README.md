@@ -71,16 +71,12 @@ Fourth-year Computer Science student at Universidad del Valle de Guatemala. Full
 ## GitHub Activity
 
 <div align="center">
-  <a href="https://github.com/hmndzzl">
-    <img width="48%" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=hmndzzl&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github" />
-  </a>
-  <a href="https://github.com/hmndzzl?tab=repositories">
-    <img width="48%" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=hmndzzl&amp;layout=donut&amp;langs_count=5&amp;hide_values=true&amp;theme=dark_github" />
-  </a>
+  <a href="https://github.com/hmndzzl"><img width="40%" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=hmndzzl&amp;rank_icon=github&amp;show_icons=true&amp;include_all_commits=true&amp;theme=dark_github&amp;line_height=40&amp;card_width=464" /></a>
+  <a href="https://github.com/hmndzzl?tab=repositories"><img width="40%" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=hmndzzl&amp;layout=donut&amp;langs_count=5&amp;hide_values=true&amp;theme=dark_github" /></a>
 </div>
 
+<br />
+
 <div align="center">
-  <a href="https://github.com/hmndzzl#contribution-activity">
-    <img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com/?user=hmndzzl&amp;theme=shadow-orange&amp;hide_border=true&amp;fire=EB8900&amp;ring=EB5454&amp;currStreakNum=EB8900&amp;sideNums=EB8900&amp;currStreakLabel=EB5454&amp;stroke=EB5454&amp;sideLabels=EB5454&amp;dates=BEBEBE&amp;background=000000" />
-  </a>
+  <a href="https://github.com/hmndzzl#contribution-activity"><img alt="GitHub Contribution Streak" src="https://streak-stats.demolab.com/?user=hmndzzl&amp;theme=github-dark-blue&amp;background=0D1117&amp;border=3D444D&amp;stroke=3D444D&amp;ring=4493F8&amp;fire=4493F8&amp;currStreakNum=4493F8&amp;currStreakLabel=4493F8&amp;sideNums=9198A1&amp;sideLabels=9198A1&amp;dates=9198A1" /></a>
 </div>
